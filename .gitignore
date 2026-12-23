@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+data/
+lakehouse/
+models/
+spark-warehouse/
+metastore_db/
+*.db
+.venv/
